@@ -1,0 +1,59 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "Vienna now: temperature, rain mm and chance, wind speed with direction, gusts; next hours of temp and rain",
+  "asked": "like the app: Vienna weather on the phone as a widget",
+  "theme": false,
+  "build": "weather",
+  "things": ["thermometer", "wind vane", "rain gauge tube", "weather station board", "wind sock", "barometer dial"],
+  "ideas": [
+    {
+      "name": "Wind vane dial",
+      "body": "big temperature beside a compass ring whose arrow points where the wind blows",
+      "holds": "ring arrow = wind direction, number in ring = km/h, big number = temp",
+      "detail": "no hourly chart in small",
+      "own": false,
+      "ground": "#0B3D91, #FFFFFF, #FF8A3D, #4DABF7; dark #06214F",
+      "type": "rounded",
+      "rows": "hour, temp, rain mm, wind arrow",
+      "fit": 4,
+      "calm": false
+    },
+    {
+      "name": "Rain gauge tube",
+      "body": "tall tube at the side filling blue with the next hours of rain",
+      "holds": "fill height = rain over next 6 h, big number = temp",
+      "detail": "gusts only from medium on",
+      "own": true,
+      "ground": "#E7F1FB, #0E2A47, #1C7ED6, #E8590C; dark #0F1A26",
+      "type": "default",
+      "rows": "hour, rain chance, mm",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Station board",
+      "body": "dark board with the temp curve over rain bars, like the app's chart",
+      "holds": "line = temp per hour, bars = rain mm, mark = now",
+      "detail": "no compass ring",
+      "own": false,
+      "ground": "#15181C, #E9ECEF, #FF8A3D, #4DABF7; dark #111316",
+      "type": "default",
+      "rows": "hour cells across: time, temp, rain",
+      "fit": 4,
+      "calm": false
+    },
+    {
+      "name": "Plain forecast card",
+      "body": "white card, ink text, orange temp line, blue rain bars, gray meta",
+      "holds": "big temp, rain and wind line, chart of next hours",
+      "detail": "no decoration",
+      "own": false,
+      "ground": "#FFFFFF, #15181C, #E8590C, #1C7ED6; dark #111316",
+      "type": "default",
+      "rows": "hour, temp, rain, wind",
+      "fit": 5,
+      "calm": true
+    }
+  ]
+}
